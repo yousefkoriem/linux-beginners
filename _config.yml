@@ -1,0 +1,6 @@
+title: Linux Beginners Setup & Scripts
+exclude:
+  - bash.sh
+  - debian-snap.sh
+  - mint-snap.sh
+  - demo.sh
